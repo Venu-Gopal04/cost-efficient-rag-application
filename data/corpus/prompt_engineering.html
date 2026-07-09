@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head><title>Prompt Engineering Basics</title></head>
+<body>
+<h1>Prompt Engineering Basics</h1>
+<p>Prompt engineering is the practice of designing inputs to a language model to reliably 
+produce a desired output, without modifying the model's underlying weights.</p>
+
+<h2>Few-Shot Prompting</h2>
+<p>Few-shot prompting provides the model with a small number of example input-output pairs 
+directly in the prompt before the actual query. This technique often improves performance 
+on tasks the model has not been explicitly fine-tuned for, by demonstrating the expected 
+format and reasoning pattern.</p>
+
+<h2>Chain-of-Thought Prompting</h2>
+<p>Chain-of-thought prompting encourages a model to produce intermediate reasoning steps 
+before arriving at a final answer, typically by including phrases such as "let's think 
+step by step" or by providing examples that show explicit reasoning. This technique has 
+been shown to significantly improve performance on tasks requiring arithmetic, logic, 
+or multi-step reasoning.</p>
+
+<h2>System Prompts</h2>
+<p>A system prompt is a special instruction given to a model before the conversation 
+begins, typically used to set the model's role, tone, or constraints. System prompts are 
+distinct from user messages and are often given higher priority by the model when 
+instructions conflict.</p>
+
+<h2>Grounding Prompts in Retrieved Context</h2>
+<p>When building retrieval-augmented systems, prompts are typically structured to 
+explicitly instruct the model to answer only using the provided context, and to state 
+clearly when the context does not contain a relevant answer, rather than generating an 
+answer from general knowledge. This structure directly reduces hallucination in 
+retrieval-augmented generation systems.</p>
+</body>
+</html>

@@ -1,0 +1,636 @@
+{
+  "timestamp": "2026-07-09T11:32:12.077213",
+  "config": {
+    "embedding_model": "all-MiniLM-L6-v2",
+    "generator_model": "llama-3.1-8b-instant",
+    "judge_model": "llama-3.3-70b-versatile",
+    "chunk_size": 500,
+    "chunk_overlap": 50,
+    "top_k": 5
+  },
+  "retrieval": {
+    "per_question": [
+      {
+        "id": "q01",
+        "question": "What mechanism does the Transformer architecture use instead of recurrence to model sequences?",
+        "relevant_source": "1706.03762v7.pdf",
+        "retrieved_sources": [
+          "1706.03762v7.pdf",
+          "1706.03762v7.pdf",
+          "1706.03762v7.pdf",
+          "1706.03762v7.pdf",
+          "1706.03762v7.pdf"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "context_precision": 1.0,
+        "retrieval_latency_ms": 66.15
+      },
+      {
+        "id": "q02",
+        "question": "What are the three vectors computed for each token in self-attention?",
+        "relevant_source": "1706.03762v7.pdf",
+        "retrieved_sources": [
+          "1706.03762v7.pdf",
+          "1706.03762v7.pdf",
+          "1706.03762v7.pdf",
+          "1706.03762v7.pdf",
+          "1706.03762v7.pdf"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "context_precision": 1.0,
+        "retrieval_latency_ms": 17.5
+      },
+      {
+        "id": "q03",
+        "question": "Why do Transformers need positional encodings?",
+        "relevant_source": "1706.03762v7.pdf",
+        "retrieved_sources": [
+          "1706.03762v7.pdf",
+          "1706.03762v7.pdf",
+          "2005.11401v4.pdf",
+          "1706.03762v7.pdf",
+          "1706.03762v7.pdf"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 0.9558295932317544,
+        "context_precision": 0.8,
+        "retrieval_latency_ms": 14.46
+      },
+      {
+        "id": "q04",
+        "question": "What is the purpose of using multiple attention heads instead of one?",
+        "relevant_source": "1706.03762v7.pdf",
+        "retrieved_sources": [
+          "1706.03762v7.pdf",
+          "1706.03762v7.pdf",
+          "1706.03762v7.pdf",
+          "1706.03762v7.pdf",
+          "1706.03762v7.pdf"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "context_precision": 1.0,
+        "retrieval_latency_ms": 12.63
+      },
+      {
+        "id": "q05",
+        "question": "What two main components are combined in a Retrieval-Augmented Generation system?",
+        "relevant_source": "2005.11401v4.pdf",
+        "retrieved_sources": [
+          "2005.11401v4.pdf",
+          "prompt_engineering.html",
+          "2005.11401v4.pdf",
+          "2005.11401v4.pdf",
+          "2005.11401v4.pdf"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 0.9047172294870751,
+        "context_precision": 0.8,
+        "retrieval_latency_ms": 17.8
+      },
+      {
+        "id": "q06",
+        "question": "What problem does RAG aim to address in knowledge-intensive NLP tasks?",
+        "relevant_source": "2005.11401v4.pdf",
+        "retrieved_sources": [
+          "2005.11401v4.pdf",
+          "2005.11401v4.pdf",
+          "2005.11401v4.pdf",
+          "2005.11401v4.pdf",
+          "2005.11401v4.pdf"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "context_precision": 1.0,
+        "retrieval_latency_ms": 18.36
+      },
+      {
+        "id": "q07",
+        "question": "What are the two RAG model variants introduced in the RAG paper?",
+        "relevant_source": "2005.11401v4.pdf",
+        "retrieved_sources": [
+          "2005.11401v4.pdf",
+          "2005.11401v4.pdf",
+          "2005.11401v4.pdf",
+          "2005.11401v4.pdf",
+          "2005.11401v4.pdf"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "context_precision": 1.0,
+        "retrieval_latency_ms": 12.42
+      },
+      {
+        "id": "q08",
+        "question": "What kind of external knowledge index does the RAG paper retrieve from?",
+        "relevant_source": "2005.11401v4.pdf",
+        "retrieved_sources": [
+          "2005.11401v4.pdf",
+          "2005.11401v4.pdf",
+          "2005.11401v4.pdf",
+          "2005.11401v4.pdf",
+          "2005.11401v4.pdf"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "context_precision": 1.0,
+        "retrieval_latency_ms": 10.62
+      },
+      {
+        "id": "q09",
+        "question": "What technique does chain-of-thought prompting rely on to improve reasoning?",
+        "relevant_source": "2201.11903v6.pdf",
+        "retrieved_sources": [
+          "2201.11903v6.pdf",
+          "2201.11903v6.pdf",
+          "prompt_engineering.html",
+          "2201.11903v6.pdf",
+          "2201.11903v6.pdf"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 0.9558295932317544,
+        "context_precision": 0.8,
+        "retrieval_latency_ms": 14.63
+      },
+      {
+        "id": "q10",
+        "question": "What type of tasks does chain-of-thought prompting help most with?",
+        "relevant_source": "2201.11903v6.pdf",
+        "retrieved_sources": [
+          "2201.11903v6.pdf",
+          "2201.11903v6.pdf",
+          "prompt_engineering.html",
+          "2201.11903v6.pdf",
+          "2201.11903v6.pdf"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 0.9558295932317544,
+        "context_precision": 0.8,
+        "retrieval_latency_ms": 15.64
+      },
+      {
+        "id": "q11",
+        "question": "How is chain-of-thought prompting typically triggered in a prompt?",
+        "relevant_source": "2201.11903v6.pdf",
+        "retrieved_sources": [
+          "2201.11903v6.pdf",
+          "prompt_engineering.html",
+          "2201.11903v6.pdf",
+          "2201.11903v6.pdf",
+          "2201.11903v6.pdf"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 0.9047172294870751,
+        "context_precision": 0.8,
+        "retrieval_latency_ms": 15.29
+      },
+      {
+        "id": "q12",
+        "question": "What model scale was needed for chain-of-thought benefits to emerge?",
+        "relevant_source": "2201.11903v6.pdf",
+        "retrieved_sources": [
+          "2201.11903v6.pdf",
+          "2201.11903v6.pdf",
+          "2201.11903v6.pdf",
+          "2201.11903v6.pdf",
+          "2201.11903v6.pdf"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "context_precision": 1.0,
+        "retrieval_latency_ms": 13.46
+      },
+      {
+        "id": "q13",
+        "question": "What is few-shot prompting?",
+        "relevant_source": "prompt_engineering.html",
+        "retrieved_sources": [
+          "2201.11903v6.pdf",
+          "2201.11903v6.pdf",
+          "2201.11903v6.pdf",
+          "prompt_engineering.html",
+          "2201.11903v6.pdf"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 0.25,
+        "ndcg": 0.43067655807339306,
+        "context_precision": 0.2,
+        "retrieval_latency_ms": 14.92
+      },
+      {
+        "id": "q14",
+        "question": "What is the role of a system prompt?",
+        "relevant_source": "prompt_engineering.html",
+        "retrieved_sources": [
+          "prompt_engineering.html",
+          "prompt_engineering.html",
+          "2201.11903v6.pdf",
+          "prompt_engineering.html",
+          "2201.11903v6.pdf"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 0.9674679834891693,
+        "context_precision": 0.6,
+        "retrieval_latency_ms": 14.61
+      },
+      {
+        "id": "q15",
+        "question": "How should prompts be structured to ground answers in retrieved context and reduce hallucination?",
+        "relevant_source": "prompt_engineering.html",
+        "retrieved_sources": [
+          "prompt_engineering.html",
+          "2201.11903v6.pdf",
+          "2201.11903v6.pdf",
+          "2201.11903v6.pdf",
+          "2201.11903v6.pdf"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "context_precision": 0.2,
+        "retrieval_latency_ms": 17.52
+      },
+      {
+        "id": "q16",
+        "question": "What algorithm is most widely adopted for approximate nearest neighbor search in vector databases?",
+        "relevant_source": "vector_databases.md",
+        "retrieved_sources": [
+          "vector_databases.md",
+          "vector_databases.md",
+          "2005.11401v4.pdf",
+          "vector_databases.md",
+          "vector_databases.md"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 0.9558295932317544,
+        "context_precision": 0.8,
+        "retrieval_latency_ms": 16.56
+      },
+      {
+        "id": "q17",
+        "question": "What is the key cost difference between managed and self-hosted vector databases?",
+        "relevant_source": "vector_databases.md",
+        "retrieved_sources": [
+          "vector_databases.md",
+          "vector_databases.md",
+          "vector_databases.md",
+          "vector_databases.md",
+          "vector_databases.md"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "context_precision": 1.0,
+        "retrieval_latency_ms": 17.7
+      },
+      {
+        "id": "q18",
+        "question": "What is metadata filtering used for in vector databases?",
+        "relevant_source": "vector_databases.md",
+        "retrieved_sources": [
+          "vector_databases.md",
+          "vector_databases.md",
+          "vector_databases.md",
+          "vector_databases.md",
+          "2005.11401v4.pdf"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 1.0,
+        "context_precision": 0.8,
+        "retrieval_latency_ms": 12.85
+      },
+      {
+        "id": "q19",
+        "question": "What ANN algorithms are commonly used besides HNSW?",
+        "relevant_source": "vector_databases.md",
+        "retrieved_sources": [
+          "vector_databases.md",
+          "2201.11903v6.pdf",
+          "vector_databases.md",
+          "1706.03762v7.pdf",
+          "2201.11903v6.pdf"
+        ],
+        "hit_rate": 1,
+        "recall": 1.0,
+        "reciprocal_rank": 1.0,
+        "ndcg": 0.9197207891481876,
+        "context_precision": 0.4,
+        "retrieval_latency_ms": 11.86
+      }
+    ],
+    "aggregate": {
+      "num_questions_evaluated": 19,
+      "hit_rate_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "mrr": 0.9605263157894737,
+      "ndcg_at_k": 0.9447693769795746,
+      "context_precision": 0.7894736842105264,
+      "p50_latency_ms": 14.92,
+      "p95_latency_ms": 66.15
+    }
+  },
+  "answers": {
+    "per_question": [
+      {
+        "id": "q01",
+        "question": "What mechanism does the Transformer architecture use instead of recurrence to model sequences?",
+        "answerable": true,
+        "answer": "The Transformer architecture uses an attention mechanism to model sequences instead of recurrence [2][4].",
+        "faithfulness": 5,
+        "relevance": 5,
+        "rationale": "The answer directly quotes the context to support its claim that the Transformer architecture uses an attention mechanism instead of recurrence to model sequences, fully addressing the question.",
+        "generation_latency_ms": 372.52,
+        "prompt_tokens": 743,
+        "completion_tokens": 19
+      },
+      {
+        "id": "q02",
+        "question": "What are the three vectors computed for each token in self-attention?",
+        "answerable": true,
+        "answer": "The three vectors computed for each token in self-attention are the query, key, and value vectors [2].",
+        "faithfulness": 5,
+        "relevance": 5,
+        "rationale": "The answer directly quotes the context and accurately identifies the three vectors computed for each token in self-attention as the query, key, and value vectors.",
+        "generation_latency_ms": 180.28,
+        "prompt_tokens": 808,
+        "completion_tokens": 24
+      },
+      {
+        "id": "q03",
+        "question": "Why do Transformers need positional encodings?",
+        "answerable": true,
+        "answer": "Transformers need positional encodings because the number of operations required to relate signals from two arbitrary input or output positions grows in the distance between positions, linearly for ConvS2S and logarithmically for ByteNet, making it more difficult to learn dependencies between distant positions [4]. This issue is reduced to a constant number of operations in the Transformer [4].",
+        "faithfulness": 5,
+        "relevance": 5,
+        "rationale": "The answer directly addresses the question and is fully supported by the context, specifically referencing the relevant information from section [4].",
+        "generation_latency_ms": 257.26,
+        "prompt_tokens": 755,
+        "completion_tokens": 74
+      },
+      {
+        "id": "q04",
+        "question": "What is the purpose of using multiple attention heads instead of one?",
+        "answerable": true,
+        "answer": "The purpose of using multiple attention heads instead of one is to allow the model to jointly attend to information from different representation subspaces at different positions, which is inhibited by averaging in single-head attention [3]. This is achieved by concatenating the output values of multiple attention heads and projecting them again, resulting in the final values [5].",
+        "faithfulness": 5,
+        "relevance": 5,
+        "rationale": "The answer directly quotes and references specific parts of the context to support its claims about the purpose of using multiple attention heads, fully addressing the question.",
+        "generation_latency_ms": 250.12,
+        "prompt_tokens": 771,
+        "completion_tokens": 68
+      },
+      {
+        "id": "q05",
+        "question": "What two main components are combined in a Retrieval-Augmented Generation system?",
+        "answerable": true,
+        "answer": "A pre-trained parametric memory (a pre-trained seq2seq model) and a non-parametric memory (a dense vector index of Wikipedia) [3].",
+        "faithfulness": 5,
+        "relevance": 5,
+        "rationale": "The answer directly quotes and references the context, accurately identifying the two main components of a Retrieval-Augmented Generation system as stated in the provided text.",
+        "generation_latency_ms": 237.09,
+        "prompt_tokens": 787,
+        "completion_tokens": 33
+      },
+      {
+        "id": "q06",
+        "question": "What problem does RAG aim to address in knowledge-intensive NLP tasks?",
+        "answerable": true,
+        "answer": "RAG aims to address the problem of relying solely on parameterized implicit knowledge bases, which cannot reasonably be expected to perform without access to an external knowledge source [3].",
+        "faithfulness": 5,
+        "relevance": 5,
+        "rationale": "The answer directly quotes and references the context to explain the problem RAG aims to address in knowledge-intensive NLP tasks.",
+        "generation_latency_ms": 209.7,
+        "prompt_tokens": 791,
+        "completion_tokens": 35
+      },
+      {
+        "id": "q07",
+        "question": "What are the two RAG model variants introduced in the RAG paper?",
+        "answerable": true,
+        "answer": "RAG-Token and RAG-Sequence [2][4].",
+        "faithfulness": 5,
+        "relevance": 5,
+        "rationale": "The answer directly quotes the context to identify the two RAG model variants, RAG-Token and RAG-Sequence, which fully addresses the question.",
+        "generation_latency_ms": 185.88,
+        "prompt_tokens": 917,
+        "completion_tokens": 14
+      },
+      {
+        "id": "q08",
+        "question": "What kind of external knowledge index does the RAG paper retrieve from?",
+        "answerable": true,
+        "answer": "The RAG paper retrieves from a Wikipedia index [4].",
+        "faithfulness": 5,
+        "relevance": 5,
+        "rationale": "The answer directly references the context to support its claim that the RAG paper retrieves from a Wikipedia index.",
+        "generation_latency_ms": 171.15,
+        "prompt_tokens": 799,
+        "completion_tokens": 13
+      },
+      {
+        "id": "q09",
+        "question": "What technique does chain-of-thought prompting rely on to improve reasoning?",
+        "answerable": true,
+        "answer": "Chain-of-thought prompting relies on providing a few chain of thought demonstrations as exemplars in prompting [4][5].",
+        "faithfulness": 5,
+        "relevance": 5,
+        "rationale": "The answer directly quotes and references the context to support its claim about chain-of-thought prompting, fully addressing the question about the technique it relies on.",
+        "generation_latency_ms": 6317.73,
+        "prompt_tokens": 746,
+        "completion_tokens": 25
+      },
+      {
+        "id": "q10",
+        "question": "What type of tasks does chain-of-thought prompting help most with?",
+        "answerable": true,
+        "answer": "Chain-of-thought prompting helps most with tasks that are challenging and require multi-step reasoning, specifically when three conditions are met: (1) the task is challenging and requires 18 multi-step reasoning steps, (2) the task requires a high level of reasoning, and (3) the task requires a high level of reasoning that is not easily learned from a few examples [2].",
+        "faithfulness": 2,
+        "relevance": 4,
+        "rationale": "The answer partially addresses the question but includes unsupported claims about the specific conditions and the number of reasoning steps required.",
+        "generation_latency_ms": 6559.15,
+        "prompt_tokens": 734,
+        "completion_tokens": 78
+      },
+      {
+        "id": "q11",
+        "question": "How is chain-of-thought prompting typically triggered in a prompt?",
+        "answerable": true,
+        "answer": "Chain-of-thought prompting is typically triggered in a prompt by including phrases such as \"let's think step by step\" or by providing examples that show explicit reasoning [2].",
+        "faithfulness": 5,
+        "relevance": 5,
+        "rationale": "The answer directly quotes and references the context to explain how chain-of-thought prompting is typically triggered in a prompt.",
+        "generation_latency_ms": 5252.76,
+        "prompt_tokens": 740,
+        "completion_tokens": 36
+      },
+      {
+        "id": "q12",
+        "question": "What model scale was needed for chain-of-thought benefits to emerge?",
+        "answerable": true,
+        "answer": "According to [1], chain-of-thought reasoning actually hurts performance for most models smaller than 10B parameters.",
+        "faithfulness": 5,
+        "relevance": 5,
+        "rationale": "The answer directly quotes the context to provide the specific model scale needed for chain-of-thought benefits to emerge, fully addressing the question.",
+        "generation_latency_ms": 8352.03,
+        "prompt_tokens": 825,
+        "completion_tokens": 24
+      },
+      {
+        "id": "q13",
+        "question": "What is few-shot prompting?",
+        "answerable": true,
+        "answer": "Few-shot prompting is a technique that provides a language model with a small number of example input-output pairs directly in the prompt before the actual query [4]. This technique often improves performance on tasks the model has not been explicitly fine-tuned for, by demonstrating the expected output [4].",
+        "faithfulness": 5,
+        "relevance": 5,
+        "rationale": "The answer directly quotes and paraphrases the definition of few-shot prompting from the context, fully addressing the question.",
+        "generation_latency_ms": 6348.5,
+        "prompt_tokens": 761,
+        "completion_tokens": 58
+      },
+      {
+        "id": "q14",
+        "question": "What is the role of a system prompt?",
+        "answerable": true,
+        "answer": "A system prompt is a special instruction given to a model before the conversation begins, typically used to set the model's role, tone, or constraints [1]. System prompts are distinct from user messages and are often given higher priority by the model when instructions conflict.",
+        "faithfulness": 5,
+        "relevance": 5,
+        "rationale": "The answer directly quotes and paraphrases the context to define the role of a system prompt, fully addressing the question.",
+        "generation_latency_ms": 7332.94,
+        "prompt_tokens": 715,
+        "completion_tokens": 53
+      },
+      {
+        "id": "q15",
+        "question": "How should prompts be structured to ground answers in retrieved context and reduce hallucination?",
+        "answerable": true,
+        "answer": "According to [1], instruct the model to answer only using the provided context, and to state clearly when the context does not contain a relevant answer, rather than generating an answer from general knowledge. This structure directly reduces hallucination in retrieval-augmented generation systems.",
+        "faithfulness": 5,
+        "relevance": 5,
+        "rationale": "The answer directly quotes and applies the relevant context from [1] to address the question about reducing hallucination in retrieval-augmented generation systems.",
+        "generation_latency_ms": 6320.8,
+        "prompt_tokens": 695,
+        "completion_tokens": 54
+      },
+      {
+        "id": "q16",
+        "question": "What algorithm is most widely adopted for approximate nearest neighbor search in vector databases?",
+        "answerable": true,
+        "answer": "HNSW (Hierarchical Navigable Small World graphs) is currently the most widely adopted algorithm for approximate nearest neighbor search in vector databases [2].",
+        "faithfulness": 5,
+        "relevance": 5,
+        "rationale": "The answer directly quotes the context to state that HNSW is the most widely adopted algorithm for approximate nearest neighbor search in vector databases, fully addressing the question.",
+        "generation_latency_ms": 7483.89,
+        "prompt_tokens": 744,
+        "completion_tokens": 32
+      },
+      {
+        "id": "q17",
+        "question": "What is the key cost difference between managed and self-hosted vector databases?",
+        "answerable": true,
+        "answer": "The key cost difference between managed and self-hosted vector databases is that managed alternatives bill based on the number of vectors stored and the compute tier selected, with costs accruing whether or not the index is actively queried [2][3]. In contrast, self-hosted options require the user to manage infrastructure but can be significantly cheaper for workloads that are large in stored volume but low in query frequency, since compute is only consumed when running [2].",
+        "faithfulness": 5,
+        "relevance": 5,
+        "rationale": "The answer directly quotes and references the context to explain the key cost difference between managed and self-hosted vector databases, fully addressing the question.",
+        "generation_latency_ms": 5282.15,
+        "prompt_tokens": 632,
+        "completion_tokens": 91
+      },
+      {
+        "id": "q18",
+        "question": "What is metadata filtering used for in vector databases?",
+        "answerable": true,
+        "answer": "Metadata filtering allows a query to restrict the search space before or during the similarity search, which is essential for use cases like multi-tenant applications or time-bound document sets [1]. It also enables filtering out answer candidates if they do not occur in top 1000 documents for the query [5].",
+        "faithfulness": 4,
+        "relevance": 5,
+        "rationale": "The answer is mostly faithful to the context but includes an unsupported claim from a different topic [5], and it directly addresses the question about metadata filtering in vector databases.",
+        "generation_latency_ms": 3272.3,
+        "prompt_tokens": 708,
+        "completion_tokens": 61
+      },
+      {
+        "id": "q19",
+        "question": "What ANN algorithms are commonly used besides HNSW?",
+        "answerable": true,
+        "answer": "IVF (Inverted File Index) and LSH (Locality-Sensitive Hashing) are commonly used ANN algorithms besides HNSW [1].",
+        "faithfulness": 5,
+        "relevance": 5,
+        "rationale": "The answer directly quotes the context to provide the specific ANN algorithms used besides HNSW, fully addressing the question.",
+        "generation_latency_ms": 8297.66,
+        "prompt_tokens": 800,
+        "completion_tokens": 32
+      },
+      {
+        "id": "q20",
+        "question": "What is the current stock price of Nvidia?",
+        "answerable": false,
+        "answer": "I don't have enough information in the provided context to answer this.",
+        "correctly_declined": true,
+        "generation_latency_ms": 9291.31,
+        "prompt_tokens": 1006,
+        "completion_tokens": 15
+      },
+      {
+        "id": "q21",
+        "question": "Explain the offside rule in football.",
+        "answerable": false,
+        "answer": "I don't have enough information in the provided context to answer this.",
+        "correctly_declined": true,
+        "generation_latency_ms": 9273.45,
+        "prompt_tokens": 863,
+        "completion_tokens": 15
+      },
+      {
+        "id": "q22",
+        "question": "Who won the 2026 FIFA World Cup?",
+        "answerable": false,
+        "answer": "I don't have enough information in the provided context to answer this.",
+        "correctly_declined": true,
+        "generation_latency_ms": 8325.92,
+        "prompt_tokens": 846,
+        "completion_tokens": 15
+      }
+    ],
+    "aggregate": {
+      "num_answerable_evaluated": 19,
+      "avg_faithfulness": 4.7894736842105265,
+      "avg_relevance": 4.947368421052632,
+      "num_unanswerable_evaluated": 3,
+      "correct_decline_rate": 1.0
+    }
+  }
+}
